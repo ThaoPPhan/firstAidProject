@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Custom font smoothing + default styles */
+body {
+  @apply text-gray-900 antialiased;
+}
+
+/* Header links hover underline */
+.nav-link {
+  @apply hover:text-gray-900 transition;
+}
+
+/* Breadcrumb styles */
+.breadcrumb span {
+  @apply px-2 text-gray-600 text-sm;
+}
+
+.breadcrumb span:not(:last-child)::after {
+  content: "|";
+  @apply ml-2 text-gray-400;
+}
+
+/* Hero background diagonal stripes */
+.hero-bg {
+  background-image: repeating-linear-gradient(
+    135deg,
+    #2c8f45 0,
+    #2c8f45 24px,
+    #39a957 24px,
+    #39a957 48px
+  );
+}
+
